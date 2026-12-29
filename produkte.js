@@ -1,4 +1,4 @@
-// Feste Artikelliste aus dem Dashboard (Sammlung produkte, Stand siehe unten). Nur Name, Gruppe, Bild und Soll.
+// Feste Artikelliste: Dashboard (Sammlung produkte) und alle aktiven Verkaufsartikel aus Speedy. Nur Name, Gruppe, Bild und Soll.
 // Dieser Code ist öffentlich erreichbar: hier nie Einkaufspreise, Umsätze oder Bestände eintragen.
 export const STAND = '2026-12-29';
 export const PRODUKTE = [
@@ -23,5 +23,43 @@ export const PRODUKTE = [
   ['shine-5', 'Shine Face 5 ml', 'tuetchen', 'shine', 6],
   ['goldglow', 'Gold & Glow Dry Oil 6 ml', 'tuetchen', 'goldglow', 7],
   ['sunshot', 'SUNShot 60 ml', 'drinks', 'sunshot', 3],
+  ['aftertan-15', 'After Tan Lotion 97 Organic 15 ml', 'tuetchen', 'aftertan15', null],
+  ['lipbalm', 'Lip Balm', 'tuetchen', 'lipbalm', null],
+  // Ab hier: Kassenartikel aus Speedy (Stand 29.12.2026), die im Dashboard keinen eigenen Bestand haben. Beim Einlesen „nur Bericht“.
+  ['cola', 'Coca-Cola 0,33 l', 'drinks', 'cola', null],
+  ['cola-zero', 'Coca-Cola Zero 0,33 l', 'drinks', 'colazero', null],
+  ['fanta', 'Fanta 0,33 l', 'drinks', 'fanta', null],
+  ['redbull', 'Red Bull 0,25 l', 'drinks', 'redbull', null],
+  ['redbull-sf', 'Red Bull Sugarfree 0,25 l', 'drinks', 'redbullsf', null],
+  ['amp-collagen', 'Ampulle 3-fach Collagen', 'ampullen', 'a_collagen', null],
+  ['amp-argan', 'Ampulle Argan-Oil', 'ampullen', 'a_argan', null],
+  ['amp-beauty', 'Ampulle Beauty Booster', 'ampullen', 'a_beauty', null],
+  ['amp-golden', 'Ampulle Golden Moments', 'ampullen', 'a_golden', null],
+  ['amp-hyaluron', 'Ampulle Hyaluron', 'ampullen', 'a_hyaluron', null],
+  ['amp-night', 'Ampulle Night Repair', 'ampullen', 'a_night', null],
+  ['amp-power', 'Ampulle Power Energy', 'ampullen', 'a_power', null],
+  ['amp-q10', 'Ampulle Q10 Biovital-Complex', 'ampullen', 'a_q10', null],
+  ['amp-retinol', 'Ampulle Retinol', 'ampullen', 'a_retinol', null],
+  ['amp-stammzellen', 'Ampulle Stammzellen Serenity', 'ampullen', 'a_stamm', null],
+  ['amp-straffung', 'Ampulle Straffung', 'ampullen', 'a_straff', null],
+  ['amp-vitc', 'Ampulle Vitamin C', 'ampullen', 'a_vitc', null],
+  ['hand-creme', 'Handcreme 75 ml (alle Sorten)', 'naegel', 'h_creme', null],
+  ['hand-creme-set', 'Handcreme 75 ml 4er-Set', 'naegel', 'h_creme4', null],
+  ['hand-schaum', 'Baehr Cremeschaum Hände', 'naegel', 'h_schaum', null],
+  ['hand-oel', 'Baehr Nagelpflegeöl 11 ml', 'naegel', 'h_oel', null],
+  ['jolifin-kokos', 'Jolifin Nagelpflegeöl Kokos 9 ml', 'naegel', 'j_coconut', null],
+  ['jolifin-vanille', 'Jolifin Nagelpflegeöl Vanille 9 ml', 'naegel', 'j_vanilla', null],
+  ['jolifin-roller', 'Jolifin Nagelölroller Vanille 10 ml', 'naegel', 'j_roller', null],
+  ['jolifin-creme', 'Jolifin Vanille Kollagen Handcreme 30 ml', 'naegel', 'j_creme', null],
+  ['feile-buffer', 'Feile + Buffer', 'naegel', 'h_feile', null],
+  ['fuss-schaum', 'Allpresan Fuß Schaum-Creme 125 ml', 'fuss', 'f_schaum', null],
+  ['fuss-crackling', 'Fußpunkt Crackling Schaum 150 ml', 'fuss', 'f_crackling', null],
+  ['fuss-pedibaehr', 'Baehr Pedibaehr Fußcreme 125 ml', 'fuss', 'f_pedi', null],
+  ['fuss-urea', 'Baehr Fußcreme Urea 40 intensiv 50 ml', 'fuss', 'f_urea', null],
+  ['fuss-vlies', 'Baehr Fuß-Vliesmaske Orange-Lemongras (1 Paar)', 'fuss', 'f_vlies', null],
+  ['maske-aloe', 'Baehr Aloe Vera Maske', 'fuss', 'f_aloe', null],
+  ['maske-hyaluron', 'Baehr Hyaluron Hydro Maske', 'fuss', 'f_hyaluron', null],
+  ['schutzbrille', 'UV Schutzbrille', 'sonst', 'schutzbrille', null],
+  ['accessoires', 'Accessoires (alle zusammen)', 'sonst', 'accessoires', null],
 ].map(([id, n, gr, bild, soll]) => ({ id, n, gr, bild: `p/${bild}.jpg`, soll }));
-export const GRUPPEN = { tuben: 'Tuben', tuetchen: 'Tütchen & Minis', drinks: 'Drinks', verbrauch: 'Verbrauchsmaterial', naegel: 'Nägel', fuss: 'Fußpflege', sonst: 'Sonstiges' };
+export const GRUPPEN = { tuben: 'Tuben', tuetchen: 'Tütchen & Minis', drinks: 'Getränke', ampullen: 'Ampullen', naegel: 'Hände & Nägel', fuss: 'Fußpflege', sonst: 'Sonstiges', verbrauch: 'Verbrauchsmaterial' };

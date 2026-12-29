@@ -1,6 +1,6 @@
 import * as D from './speicher.js';
 import { PRODUKTE, GRUPPEN, STAND } from './produkte.js';
-const FASSUNG = '1.0.0';
+const FASSUNG = '1.1.0';
 // Alles, was nicht von der echten Adresse kommt, wird in der Datei als Testzählung gekennzeichnet. Das Einlesen am PC lehnt solche Dateien ab.
 const TEST = location.hostname !== 'sonnencenter-rheidt.github.io';
 
@@ -211,7 +211,7 @@ function artikelListe(zurueck) {
   scrollTo(0, 0);
 }
 function artikelForm(a, danach) {
-  let gr = a?.gr || (['alle', 'tuben', 'tuetchen', 'drinks'].includes(ansicht.gruppe) ? 'verbrauch' : ansicht.gruppe);
+  let gr = a?.gr || (['alle', 'tuben', 'tuetchen', 'drinks', 'ampullen'].includes(ansicht.gruppe) ? 'verbrauch' : ansicht.gruppe);
   const d = dialog(h`<h2>${a ? 'Artikel ändern' : 'Neuer Artikel'}</h2><label class="feld"><span>Name</span><input id="an" maxlength="60" autocomplete="off" value="${a?.n || ''}"></label>
     <div class="feld"><span>Gruppe</span><div class="chips">${reihenfolge.map(g => h`<button data-a="gr" data-schnell="1" data-w="${g}" class="${g === gr ? 'an' : ''}">${GRUPPEN[g]}</button>`)}</div></div>
     <label class="feld kurz"><span>Soll (freiwillig): so viele sollen immer da sein</span><input id="as" inputmode="numeric" maxlength="4" autocomplete="off" value="${a?.soll ?? ''}"></label><p class="fehler" id="af"></p>
