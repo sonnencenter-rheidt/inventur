@@ -58,7 +58,5 @@ export const PRODUKTE = [
   ['fuss-vlies', 'Baehr Fuß-Vliesmaske Orange-Lemongras (1 Paar)', 'fuss', 'f_vlies', 1],
   ['maske-aloe', 'Baehr Aloe Vera Maske', 'fuss', 'f_aloe', null],
   ['maske-hyaluron', 'Baehr Hyaluron Hydro Maske', 'fuss', 'f_hyaluron', 1],
-  ['schutzbrille', 'UV Schutzbrille', 'sonst', 'schutzbrille', 1],
-  ['accessoires', 'Accessoires (alle zusammen)', 'sonst', 'accessoires', null],
 ].map(([id, n, gr, bild, soll]) => ({ id, n, gr, bild: `p/${bild}.jpg`, soll }));
 export const GRUPPEN = { tuben: 'Tuben', tuetchen: 'Tütchen & Minis', drinks: 'Getränke', ampullen: 'Ampullen', naegel: 'Hände & Nägel', fuss: 'Fußpflege', sonst: 'Sonstiges', verbrauch: 'Verbrauchsmaterial' };

@@ -1,6 +1,6 @@
 import * as D from './speicher.js';
 import { PRODUKTE, GRUPPEN, STAND } from './produkte.js';
-const FASSUNG = '1.2.0';
+const FASSUNG = '1.3.0';
 // Alles, was nicht von der echten Adresse kommt, wird in der Datei als Testzählung gekennzeichnet. Das Einlesen am PC lehnt solche Dateien ab.
 const TEST = location.hostname !== 'sonnencenter-rheidt.github.io';
 
